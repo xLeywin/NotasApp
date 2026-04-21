@@ -1,0 +1,5 @@
+/build
+
+# Testes
+/src/androidTest/
+/src/test/
